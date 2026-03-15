@@ -1,0 +1,15 @@
+!v 1
+!h create hello world crate files
+!w Cargo.toml:
+[package]
+name = "hello_aix"
+version = "0.1.0"
+edition = "2024"
+!.
+!w src/main.rs:
+fn main() {
+    println!("hello");
+}
+!.
+!x cargo run
+!s hello project created

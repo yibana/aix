@@ -1,0 +1,7 @@
+!v 1
+!w note.txt:
+line 1
+!..
+line 3
+!.
+!s wrote a file containing a literal terminator line

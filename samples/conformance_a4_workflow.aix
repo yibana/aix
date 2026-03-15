@@ -1,0 +1,5 @@
+!v 1
+!c mem:goal
+!r Cargo.toml
+!l manifest loaded into context
+!s workflow completed

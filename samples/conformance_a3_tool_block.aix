@@ -1,0 +1,6 @@
+!v 1
+!t echo:
+text=AIX DSL parser design
+top=5
+!.
+!s tool call formed correctly

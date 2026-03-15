@@ -1,0 +1,6 @@
+!v 1
+!h create one file
+!w note.txt:
+hello from AIX
+!.
+!s done

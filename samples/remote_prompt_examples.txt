@@ -1,0 +1,26 @@
+Example 5: create two files
+!v 1
+!w Cargo.toml:
+[package]
+name = "demo"
+version = "0.1.0"
+edition = "2024"
+!.
+!w src/main.rs:
+fn main() {
+    println!("demo");
+}
+!.
+!s project files created
+
+Example 6: inspect before rewrite
+!v 1
+!r config.toml
+!w config.toml:
+mode = "safe"
+!.
+!s config rewritten
+
+Example 7: blocked by missing information
+!v 1
+!e E_INPUT missing destination filename

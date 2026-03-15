@@ -1,0 +1,16 @@
+帮我写一个很小的 Rust 示例程序，放在 `sandbox/natural_demo/` 目录下。
+
+我想要一个最小可运行的命令行程序，运行后打印两行内容：
+
+- `hello from aix`
+- `natural task demo`
+
+请先看看当前仓库里的 `Cargo.toml`，再在 `sandbox/natural_demo/` 下面把这个小项目搭出来，至少包含：
+
+- `Cargo.toml`
+- `src/main.rs`
+- `README.md`
+
+README 不用太长，简单说明这个 demo 是做什么的就行。如果你觉得有必要，可以顺手补一小段说明。
+
+完成后请验证一下结果，最好实际运行一次这个 demo；如果中途缺少必要信息或者无法继续，就明确报错，不要假装已经完成。

@@ -1,0 +1,12 @@
+!v 1
+!h verify the model can use blocks and summaries
+!w note.txt:
+line 1
+!..
+line 3
+!.
+!t echo:
+text=model respected the escaped terminator rule
+!.
+!l finished write and tool phases
+!s remote model conformance sample completed
